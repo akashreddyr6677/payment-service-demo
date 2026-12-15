@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Antora and Node.js
+node_modules/
+build/
+.cache/
+
+# Secrets
+.env
+newrelic.ini
