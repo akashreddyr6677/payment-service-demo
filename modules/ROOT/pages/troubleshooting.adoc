@@ -1,0 +1,40 @@
+﻿= Troubleshooting
+
+== Application Unavailable
+
+Verify that the FastAPI server is running on port 8000.
+
+[source,powershell]
+----
+python -m uvicorn app:app --reload
+----
+
+== Health Check
+
+[source,powershell]
+----
+Invoke-RestMethod http://127.0.0.1:8000/health
+----
+
+Expected status: healthy.
+
+== Slow Payment Response
+
+The slow-payment endpoint contains an intentional delay for monitoring demonstrations.
+
+For unexpected latency, inspect transaction traces and application logs after New Relic is configured.
+
+== Documentation Not Displayed
+
+Verify that the AsciiDoc files contain content and regenerate the Antora website.
+
+[source,powershell]
+----
+npx antora antora-playbook.yml
+----
+
+== GitHub Authentication
+
+Private repository access requires appropriate authentication and repository permissions.
+
+Never store access tokens in source code or documentation.

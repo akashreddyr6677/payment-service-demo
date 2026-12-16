@@ -1,0 +1,26 @@
+﻿= Payment Service Overview
+
+The Payment Service is a demonstration application developed using Python and FastAPI.
+
+== Project Objective
+
+Integrate Antora documentation, GitHub source code and New Relic monitoring into a unified AI-powered knowledge system.
+
+== Components
+
+* FastAPI: Payment service application.
+* GitHub: Source code and documentation repository.
+* Antora: Technical knowledge base.
+* New Relic: Planned application performance monitoring.
+* RAG: Planned AI-powered question answering.
+
+== Available Endpoints
+
+* `/` - Application information.
+* `/health` - Service health status.
+* `/payment` - Normal payment simulation.
+* `/slow-payment` - Slow payment simulation.
+
+== API Testing
+
+http://127.0.0.1:8000/docs[Open Payment Service API]

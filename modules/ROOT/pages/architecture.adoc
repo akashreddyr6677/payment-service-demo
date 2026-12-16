@@ -1,0 +1,39 @@
+﻿= System Architecture
+
+== Application Architecture
+
+The Payment Service uses Python, FastAPI and Uvicorn.
+
+[source,text]
+----
+User Request
+     |
+     v
+FastAPI Application
+     |
+     v
+Payment Endpoint
+     |
+     v
+JSON Response
+----
+
+== Proposed Integration Architecture
+
+[source,text]
+----
+GitHub Repository ----> Antora Documentation
+       |                         |
+       |                         v
+       |                   Document Retrieval
+       |                         |
+FastAPI Application              |
+       |                         |
+       v                         v
+   New Relic -------------> RAG Engine
+                                 |
+                                 v
+                           AI Assistant
+----
+
+New Relic and the RAG engine are planned integration components.

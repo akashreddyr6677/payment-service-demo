@@ -1,0 +1,34 @@
+﻿= Performance Monitoring
+
+== Baseline Performance
+
+Initial local testing using PowerShell produced the following measurements.
+
+[cols="2,2",options="header"]
+|===
+|Endpoint |Measured Response Time
+
+|/payment |239.22 milliseconds
+|/slow-payment |3042.97 milliseconds
+|===
+
+These are individual local measurements, not production averages.
+
+== Planned New Relic Metrics
+
+* Average response time
+* Transaction throughput
+* Error rate
+* Apdex score
+* Transaction duration
+* Application availability
+
+== Slow Payment Scenario
+
+The slow-payment endpoint intentionally simulates a delay of approximately three seconds.
+
+This endpoint will be used to demonstrate performance monitoring in New Relic.
+
+== Monitoring Integration
+
+New Relic integration is the next implementation phase.

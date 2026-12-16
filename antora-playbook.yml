@@ -5,8 +5,8 @@ site:
 
 content:
   sources:
-    - url: https://github.com/akashreddyr6677/payment-service-demo.git
-      branches: main
+    - url: .
+      branches: HEAD
 
 ui:
   bundle:
